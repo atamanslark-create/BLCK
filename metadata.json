@@ -1,0 +1,8 @@
+{
+  "name": "Remix: GameBro UA",
+  "description": "Українська ігрова спільнота з CS 2, Dota 2, FIFA та інших ігор. Анонси турнірів та соціальні мережі.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
